@@ -1,0 +1,20 @@
+In the Monday lab session, 5 profile locations were recorded in 3 flights. 
+
+Each profile location had an ascending and descending profile recorded. That is, at each location the airborne sensor was placed near ground level (see below for details on minimum height), ascended to maximum height (see below for details on max height), hovered at max height for roughly 10-15 seconds, and then descended back to the near ground level height.
+
+Max height for all locations was such that the UAV was 400 ft above the takeoff point. Veterans Park is generally level, so ground elevations can be assumed to be roughly constant for all locations. The airborne sensor was suspended 25 ft below the UAV. 
+
+Minimum height for non-forest locations was such that the airborne sensor was placed within 0-3 ft of the ground. For the native forest location, the presence of large trees meant that minimum height for the UAV was approximately 65 ft above the takeoff point, and the sensor was suspended 25 ft below that.
+
+Data files from the UAV for each flight have exact lat/lon/elevation coordinates at sub-second resolution. There are also KMZ files for each flight that can be opened in Google Earth to see flight tracks.
+
+FLIGHT #1 
+Synthetic turf field
+Native forest
+
+FLIGHT #2 
+Grassy field
+Paved parking lot
+
+FLIGHT #3
+Native forest (slower ascent and descent rates than in flight #1)
